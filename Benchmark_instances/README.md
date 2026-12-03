@@ -35,17 +35,3 @@ This benchmark dataset is based on the methodology introduced in Marius M. Solom
 
 > Solomon, M. M. (1987). Algorithms for the vehicle routing and scheduling problems with time window constraints. *Operations Research*, 35(2), 254–265. https://doi.org/10.1287/opre.35.2.254
 
-If you use these instances in your research, please cite:
-
-```bibtex
-@article{solomon1987algorithms,
-  title={Algorithms for the vehicle routing and scheduling problems with time window constraints},
-  author={Solomon, Marius M.},
-  journal={Operations Research},
-  volume={35},
-  number={2},
-  pages={254--265},
-  year={1987},
-  publisher={INFORMS},
-  doi={10.1287/opre.35.2.254}
-}
