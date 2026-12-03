@@ -41,24 +41,4 @@ Contains the consolidated experimental outputs comparing the MILP formulation, t
 
 ---
 
-## 👥 Authors
 
-- **José Abreu Ferreira** — Department of Industrial Engineering, Federal University of Ceará, Ceará, Brazil
-- **Ana Letícia S. B. Menezes** — Department of Industrial Engineering, Federal University of Ceará, Ceará, Brazil
-- **Jovanna Pinheiro Ferreira** — Department of Industrial Engineering, Federal University of Ceará, Ceará, Brazil
-- **Bruno de Athayde Prata** — Department of Industrial Engineering / ENGINE - Group in Industrial Engineering and Computational Intelligence, Federal University of Ceará, Ceará, Brazil (`baprata@ufc.br`)
-- **Luciano Perdigão Cota** *(Corresponding Author)* — Vale Institute of Technology, Ouro Preto, Brazil (`luciano.p.cota@itv.org`)
-
----
-
-## 📖 Citation
-
-If you use the benchmark instances, case study data, or computational results from this repository in your research, please cite:
-
-```bibtex
-@article{ferreira2026esrptw,
-  title   = {Solving an Employee Shuttle Routing Problem with Time Windows in the Mining Industry},
-  author  = {Ferreira, Jos{\'e} Abreu and Menezes, Ana Let{\'\i}cia S. B. and Ferreira, Jovanna Pinheiro and Prata, Bruno de Athayde and Cota, Luciano Perdig{\~a}o},
-  year    = {2026},
-  note    = {Manuscript submitted for publication}
-}
